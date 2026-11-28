@@ -1,7 +1,7 @@
 <div align="center">
   
   <!-- 打字机效果标题 -->
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36D1DC&center=true&width=435&lines=Hi,+I'm+there;CS+%26+Finance+Major+@+NJU;Exploring+Tech+%C3%97+Finance" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36D1DC&center=true&width=435&lines=Hi,+there;CS+%26+Finance+Major+@+NJU;Exploring+Tech+%C3%97+Finance" alt="Typing SVG" />
   
   <br />
 
